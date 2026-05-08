@@ -1,0 +1,9 @@
+# python-stealth-scraper — dependencies
+# Install: pip install -r requirements.txt
+
+# Required
+requests>=2.31.0
+
+# Optional — faster HTML parsing in extract_emails example
+# beautifulsoup4>=4.12.0
+# lxml>=5.0.0
